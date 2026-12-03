@@ -15,3 +15,5 @@ jobs:
           python-version: "3.12"
       - name: Validate skill
         run: python scripts/validate_skill.py
+      - name: Validator unit tests
+        run: python -m unittest discover -s tests -v

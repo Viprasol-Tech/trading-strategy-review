@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- The skill file is now `SKILL.md`. It shipped as lowercase `skill.md`, which Claude Code
+  does not load on case-sensitive file systems (Linux), so the skill could be silently
+  missing after install. README links and install note updated.
+- `scripts/validate_skill.py` checks the file name's exact case (a plain existence check
+  passed for `skill.md` on Windows and macOS), and that `name` is lowercase letters, digits
+  and hyphens (max 64 chars) and `description` is 40-1024 characters. CI now also runs the
+  validator's unit tests.
+
 ## [1.0.0] - 2025-06-12
 
 ### Added

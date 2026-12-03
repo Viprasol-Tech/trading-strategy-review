@@ -5,7 +5,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/Viprasol-Tech/trading-strategy-review?style=social)](https://github.com/Viprasol-Tech/trading-strategy-review/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Compatible-7C3AED)](#works-with)
-[![Backtest Pitfalls](https://img.shields.io/badge/Backtest%20Pitfalls-16%2B-green)](skill.md)
+[![Backtest Pitfalls](https://img.shields.io/badge/Backtest%20Pitfalls-16%2B-green)](SKILL.md)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
 
 **Works with:** Claude Code · Codex · Cursor · Copilot · Gemini CLI · and 26+ agent tools that read portable Agent Skills.
@@ -27,7 +27,7 @@ git clone https://github.com/Viprasol-Tech/trading-strategy-review \
 ```
 
 The whole skill is plain markdown — there's nothing to build or install. Your agent picks it
-up from `skill.md`.
+up from `SKILL.md`.
 
 ## Try It
 
@@ -91,7 +91,7 @@ the way a careful quant would — and tell you which problems actually block dep
 | No transaction costs | cost term = 0 | Overstated net edge |
 | Future-referencing signal | `shift(-n)`, `close[future]`, `lookahead_on` | Look-ahead / repainting |
 
-See the full methodology in **[skill.md](skill.md)** and worked reports in **[examples/](examples/)**.
+See the full methodology in **[SKILL.md](SKILL.md)** and worked reports in **[examples/](examples/)**.
 
 ### Examples
 
